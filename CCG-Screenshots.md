@@ -1,1 +1,1 @@
-![CCG Screenshots](https://i.hizliresim.com/Ikd8ay)
+![CCG Screenshots](https://hizliresim.com/Ikd8ay)
