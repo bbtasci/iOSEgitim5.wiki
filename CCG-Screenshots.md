@@ -1,1 +1,1 @@
-![CCG Screenshots](https://drive.google.com/file/d/1E-4fnfe1f8QdpiQzQWHSZQIKtIR5lcHx/view?usp=sharing)
+![CCG Screenshots](https://i.hizliresim.com/Ikd8ay)
